@@ -1,0 +1,14 @@
+{
+  "name": "devilrat-v1",
+  "version": "1.0.0",
+  "description": "DEVILRAT V1 - Ultimate Control Panel",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.13.0",
+    "uuid": "^9.0.0"
+  }
+}
